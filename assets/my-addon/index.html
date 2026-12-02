@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML 引入 JS 示例</title>
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 24px; }
+    button { padding: 6px 14px; margin-right: 8px; cursor: pointer; }
+    #output { margin-top: 16px; color: #2c7; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>HTML 引入 JavaScript 示例</h1>
+
+  <button id="btnInline">内联 JS</button>
+  <button id="btnExternal">外部 JS</button>
+  <button id="btnModule">模块化 JS</button>
+
+  <div id="output">点按钮看效果 →</div>
+
+
+  <script>
+    document.getElementById('btnInline').addEventListener('click', function () {
+      document.getElementById('output').textContent = '这是内联 JS 触发的 ✅';
+    });
+  </script>
+
+  <script src="./test.js"></script>
+
+  <script type="module" src="./module.js"></script>
+
+</body>
+</html>

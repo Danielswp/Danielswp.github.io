@@ -76,7 +76,8 @@
     const pdfBooks = [
         { title: '跟我一起写 Makefile', file: 'assets/pdf/跟我一起写Makefile_陈皓.pdf' },
         { title: '大话设计模式C++', file: 'assets/pdf/大话设计模式C++.pdf' },
-		{ title: '周易', file: 'assets/pdf/周易.pdf' }
+		{ title: '周易', file: 'assets/pdf/周易.pdf' },
+		{ title: 'C++异步编程', file: 'assets/pdf/C++异步编程.pdf' }
     ];
 
     function renderPdfs() {
