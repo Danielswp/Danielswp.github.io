@@ -78,7 +78,8 @@
         { title: '大话设计模式C++', file: 'assets/pdf/大话设计模式C++.pdf' },
 		{ title: '周易', file: 'assets/pdf/周易.pdf' },
 		{ title: 'C++异步编程', file: 'assets/pdf/C++异步编程.pdf' },
-		{ title: 'Wireshark网络分析就这么简单', file: 'assets/pdf/Wireshark网络分析就这么简单.pdf' }
+		{ title: 'Wireshark网络分析就这么简单', file: 'assets/pdf/Wireshark网络分析就这么简单.pdf' },
+		{ title: '网络是怎样连接的 (户根勤)', file: 'assets/pdf/网络是怎样连接的 (户根勤).pdf' }	
     ];
 
     function renderPdfs() {
